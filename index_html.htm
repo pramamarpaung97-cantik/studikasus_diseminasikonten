@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perbandingan Tata Letak Visual</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #e9ecef; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            padding: 40px; 
+            margin: 0;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .container { 
+            display: flex; 
+            gap: 50px; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+        }
+
+        /* --- POSTER A: DESAIN BURUK --- */
+        .poster-a {
+            background-color: #FF0000; /* Warna Merah Terang */
+            color: #FFFF00; /* Font Kuning */
+            width: 320px;
+            height: 450px;
+            padding: 0px; /* Tidak ada ruang kosong / margin */
+            border: 4px solid #000;
+            text-align: justify;
+            line-height: 0.8; /* Teks sangat bertumpuk */
+            overflow: hidden; /* Memotong teks jika berlebih */
+        }
+        .poster-a h1 { 
+            font-size: 26px; 
+            margin: 0; 
+            text-transform: uppercase;
+        }
+        .poster-a p { 
+            font-size: 18px; 
+            margin: 0; 
+            font-weight: 900; 
+            letter-spacing: -1.5px; /* Jarak huruf terlalu rapat */
+        }
+
+        /* --- POSTER B: DESAIN BAIK --- */
+        .poster-b {
+            background-color: #FFFFFF; /* Latar putih (White Space lega) */
+            color: #34495E; /* Warna font gelap harmonis */
+            width: 320px;
+            height: 450px;
+            padding: 35px 25px; /* Ruang kosong (White Space) yang luas */
+            border-radius: 15px; /* Sudut membulat modern */
+            box-shadow: 0 15px 25px rgba(0,0,0,0.15); /* Efek bayangan elegan */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .poster-b h1 { 
+            color: #2980B9; /* Biru harmonis */
+            font-size: 24px; 
+            margin: 0 0 10px 0; 
+            border-bottom: 3px solid #3498DB; 
+            padding-bottom: 10px;
+            text-align: center;
+            line-height: 1.2;
+        }
+        .poster-b .subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #7F8C8D;
+            margin-bottom: 20px;
+        }
+        .poster-b ul { 
+            padding: 0; 
+            margin: 0; 
+            list-style: none;
+        }
+        .poster-b li { 
+            font-size: 14px; 
+            margin-bottom: 15px; 
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: #F8F9FA;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .poster-b .highlight { 
+            background-color: #E8F8F5; 
+            color: #16A085; 
+            padding: 15px; 
+            border-radius: 10px; 
+            text-align: center; 
+            font-weight: bold; 
+            font-size: 13px;
+            border: 1px dashed #1ABC9C;
+        }
+        
+        .label {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 18px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Contoh Media: Perbandingan Tata Letak Visual</h2>
+    
+    <div class="container">
+        <!-- BUNGKUS POSTER A -->
+        <div>
+            <div class="poster-a">
+                <h1>PENGUMUMAN PENTING SEMUA SISWA!!!</h1>
+                <p>DIHARAPKAN MEMBACA INFORMASI INI KARENA SANGAT PENTING SEKALI MENGENAI KEGIATAN KEMAH BAKTI YANG AKAN DILAKSANAKAN PADA HARI SABTU MINGGU DEPAN TOLONG SEMUANYA WAJIB IKUT KARENA KALAU TIDAK IKUT NANTI AKAN MENDAPATKAN SANKSI DARI SEKOLAH DAN JANGAN LUPA BAWA PERLENGKAPAN SEPERTI TENDA TIKAR SENTER MAKANAN MINUMAN OBAT OBATAN BAJU GANTI DAN LAIN LAIN KUMPUL DI LAPANGAN JAM ENAM PAGI TEPAT TIDAK BOLEH TERLAMBAT KARENA BUS AKAN LANGSUNG BERANGKAT TOLONG KASIH TAHU TEMAN TEMAN YANG LAIN JUGA YA TERIMA KASIH ATAS PERHATIANNYA JANGAN SAMPAI ADA YANG LUPA BAWA BARANG BAWAAN!!!</p>
+            </div>
+         
+        </div>
+
+        <!-- BUNGKUS POSTER B -->
+        <div>
+            <div class="poster-b">
+                <div>
+                    <h1>KEMAH BAKTI<br>SEKOLAH 2026</h1>
+                    <p class="subtitle">Siapkan dirimu untuk petualangan seru bersama teman-teman!</p>
+                    <ul>
+                        <li>📅 <strong>Sabtu - Minggu</strong><br>4-5 Juli 2026</li>
+                        <li>⏰ <strong>06.00 WIB</strong><br>Kumpul di Lapangan</li>
+                        <li>📍 <strong>Bumi Perkemahan</strong><br>Berangkat bersama bus</li>
+                    </ul>
+                </div>
+                <div class="highlight">
+                    🎒 Wajib bawa: Tenda, Senter & Obat Pribadi
+                </div>
+            </div>
+          
+        </div>
+    </div>
+
+</body>
+</html>
